@@ -1,0 +1,83 @@
+@media screen and (max-width: 26.5625rem) {
+  .desktop-only {
+    display: none;
+  }
+
+  .container {
+    gap: 2rem;
+  }
+
+  header {
+    & nav {
+
+      & .primary {
+        padding: 1rem;
+      }
+
+      & .secondary {
+        display: flex;
+        overflow-x: auto;
+        scrollbar-width: none;
+        white-space: nowrap;
+        gap: 2rem;
+        padding: .875rem 1rem;
+      }
+
+      & .secondary::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+
+  main {
+    padding: 1rem 1rem 2.5rem;
+    gap: 2rem;
+
+    & img {
+      width: 100%;
+    }
+
+    .featured {
+      grid-template-columns: 1fr;
+
+      & img {
+        height: 100%;
+      }
+
+      & .featured-item-big {
+        height: 416px;
+
+        & .featured-item-info {
+          padding: 2rem 1rem 1rem;
+        }
+      }
+
+      & .featured-item-list {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .weekly {
+      & .most-read {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .ai {
+      grid-template-columns: 1fr;
+
+      & .news-ai {
+        & article {
+          & img {
+            order: 1;
+            max-height: 80px;
+          }
+
+          & div {
+            order: 2;
+          }
+        }
+      }
+    }
+  }
+}

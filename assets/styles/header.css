@@ -1,0 +1,18 @@
+header {
+  & nav {
+    & .primary {
+      padding: 1.25rem 2rem;
+
+      & li a {
+        display: flex;
+        align-items: center;
+        gap: .5rem;
+      }
+    }
+
+    & .secondary {
+      padding: .875rem 2rem;
+      border-block: 1px solid var(--stroke-color);
+    }
+  }
+}
